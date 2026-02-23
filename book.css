@@ -1,0 +1,76 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f6f9;
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.navbar input {
+    border-radius: 20px;
+}
+
+.navbar .btn-light {
+    border-radius: 20px;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(to right, #141e30, #243b55);
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+/* Cards */
+.card img {
+    height: 350px;
+    object-fit: cover;
+}
+
+.movie-card {
+    transition: transform 0.3s ease;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+}
+
+/* Sports Background */
+.sports-section {
+    background: linear-gradient(45deg, #36d1dc, #5b86e5);
+    color: white;
+}
+
+/* Offers */
+.offer-box {
+    padding: 30px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.offer-box:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    background-color: #212529;
+    color: white;
+    padding: 20px 0;
+}
